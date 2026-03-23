@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+.vscode/
+.DS_Store
+Thumbs.db
+eda_distributions.png
+confusion_matrix.png
